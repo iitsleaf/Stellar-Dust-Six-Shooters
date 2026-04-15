@@ -1,0 +1,29 @@
+﻿title: BatteryQuest
+---
+Narrator: Written by Alex MacGregor (200609782)
+Unit 77: Actually while you are currently here, can you find my spare battery? I’m not going to last much longer without it. I think it dropped down into the cave below. If you find it for me I can probably trade you a fancy weapon.
+    -> Accept Quest
+    <<jump AcceptQuest>>
+    -> Reject Quest
+    <<jump RejectQuest>>
+=== 
+title: RejectQuest
+---
+You: Can’t do that I’m afraid, I’ve got a world to save.
+Unit 77: Ah well, guess I’ll have to find it myself.
+
+===
+
+title: AcceptQuest
+---
+You: Sure.
+Unit 77: Thank you.
+<<set $AlexQuest = 1>>
+===
+
+title: GivingBattery
+---
+Unit 77: “Oh thank the mechanical minds you got my battery back. Well I guess I got to keep my promise. Here’s the new weapon:”
+
+===
+
